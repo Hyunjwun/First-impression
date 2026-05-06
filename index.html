@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Impression Wall</title>
+    <link rel="icon" href="favicon.png">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Patrick+Hand&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="noise"></div>
+
+    <div class="container">
+
+        <div class="graffiti-tag">WHO DO I LOOK LIKE TO U?</div>
+
+        <h1>PIN UR FIRST IMPRESSION OF ME</h1>
+        <p class="sub">anonymous thoughts go straight onto the wall.</p>
+
+        <div class="submit-box">
+            <textarea id="impressionInput" placeholder="drop your first impression..."></textarea>
+            <input type="text" id="nameInput" placeholder="@name optional">
+            <button onclick="addStickyNote()">PIN IT</button>
+        </div>
+
+        <div id="wall"></div>
+
+    </div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
